@@ -3,6 +3,10 @@ name = "forma_acoustic_studio"
 version = "0.2.0"
 edition = "2021"
 description = "Pure Rust native macOS physical UI sound synthesizer with egui GUI, rodio/cpal CoreAudio playback, Rayon Mindlin-Reissner FDTD, and Force Touch haptics"
+authors = ["plaunygo"]
+license = "Apache-2.0"
+repository = "https://github.com/plaunygo/FormaAcousticLab"
+
 
 [dependencies]
 eframe = "0.30"
