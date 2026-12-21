@@ -1,0 +1,13 @@
+pub mod bessel_doublet;
+pub mod binaural;
+pub mod din45692;
+pub mod erb_iso226;
+pub mod helmholtz_cavity;
+pub mod hunt_crossley;
+pub mod mindlin_fdtd;
+pub mod minnaert;
+pub mod plate_strike;
+pub mod speaker_profile;
+pub mod stick_slip;
+pub mod thermoelastic;
+pub mod waveguide_string;

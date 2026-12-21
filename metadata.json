@@ -1,0 +1,6 @@
+{
+  "name": "Forma Acoustic Lab",
+  "description": "Физическая студия синтеза UI-звуков на Rust, Tauri и rodio для macOS с моделями Hunt-Crossley, Mindlin-Reissner FDTD и контролем DIN 45692.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

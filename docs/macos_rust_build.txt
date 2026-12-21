@@ -1,0 +1,36 @@
+================================================================================
+ИНСТРУКЦИЯ ПО КОМПИЛЯЦИИ ЧИСТОГО RUST-ПРОЕКТА ПОД macOS В VS CODE
+================================================================================
+
+1. ЧТО ПОТРЕБУЕТСЯ НА macOS (ОДНОКРАТНО)
+  1) Установить Xcode Command Line Tools (нужны для CoreAudio и Metal):
+     xcode-select --install
+  2) Установить Rust toolchain (rustup + cargo):
+     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+  3) В VS Code установить расширения из .vscode/extensions.json:
+     - rust-analyzer (rust-lang.rust-analyzer)
+     - CodeLLDB (vadimcn.vscode-lldb)
+
+2. ЗАПУСК ЧИСТОГО RUST ПРИЛОЖЕНИЯ БЕЗ БРАУЗЕРА И NODE.JS
+  Проект полностью автономен в папке rust_studio/ (интерфейс на egui/eframe
+  поверх Metal, звук через rodio + cpal CoreAudio, виброотклик трекпада через
+  NSHapticFeedbackManager, диалоги сохранения через rfd).
+
+  В терминале VS Code:
+    cd rust_studio
+    cargo run --release
+
+  Или через меню VS Code: Terminal -> Run Build Task... (Cmd+Shift+B) ->
+  "Run Pure Rust Studio (macOS Release)". Для отладки нажмите F5.
+
+3. СБОРКА ПОРТАТИВНОГО БИНАРНИКА / UNIVERSAL macOS .APP
+  - Для Apple Silicon (M1/M2/M3/M4):
+    cd rust_studio && cargo build --release
+    Бинарный файл: rust_studio/target/release/forma_acoustic_studio
+  - Для создания .app бандла (опционально):
+    cargo install cargo-bundle
+    cargo bundle --release
+
+4. ОПЦИОНАЛЬНАЯ ВЕРСИЯ НА TAURI v2 (ЕСЛИ НУЖЕН WEBVIEW)
+  Находится в src-tauri/ + src/. Запуск: npm install && npx @tauri-apps/cli dev.
+================================================================================
