@@ -4,8 +4,11 @@
 
 Вместо проигрывания готовых сэмплов программа рассчитывает звук в реальном времени через физическое моделирование удара и резонанса материалов (стекло, керамика, дерево, металл, пневматика). На выходе получаются согласованные семейства звуков для всего интерфейса с контролем психоакустической резкости, чтобы клики и уведомления не утомляли при частом использовании.
 
-> *Скриншоты интерфейса (перетащите сюда свои PNG при редактировании на GitHub):*
-> `![Main Window](docs/screenshot-main.png)`
+> *Скриншоты интерфейса:*
+> <img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/5635d980-6fac-4d33-8bb7-e04a9d9d55c1" />
+> <img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/141dddc6-230e-4351-a4db-5590ccaa6c11" />
+> <img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/0261992a-8762-4802-beaa-4016ccff5231" />
+
 
 ---
 
@@ -42,7 +45,13 @@
 
 ## Сборка из исходников
 
-Ии в помощь. У меня всё ок было, я буду сюда грузить только рабочий исходный код
+# На macOS (Apple Silicon / Intel) в терминале VS Code:
+   ```bash
+   xcode-select --install
+   cd rust_studio
+   cargo run --release         # Запуск нативного окна без браузера (egui + rodio + Force Touch)
+   cargo build --release       # Сборка оптимизированного бинарника target/release/forma_acoustic_studio
+   ```
 
 ---
 
