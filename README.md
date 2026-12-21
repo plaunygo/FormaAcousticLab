@@ -42,17 +42,7 @@
 
 ## Сборка из исходников
 
-Понадобятся установленные `rustup` / `cargo` и `node` (v20+).
-
-```bash
-git clone [https://github.comhttps://github.com/plaunygo/FormaAcousticLab](https://github.com/plaunygo/FormaAcousticLab)
-cd FormaAcousticLab
-
-npm install --legacy-peer-deps
-npx @tauri-apps/cli build
-```
-
-Готовый `.app` и образ `.dmg` появятся в `src-tauri/target/release/bundle/`.
+Ии в помощь. У меня всё ок было, я буду сюда грузить только рабочий исходный код
 
 ---
 
