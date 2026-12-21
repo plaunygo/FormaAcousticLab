@@ -4,6 +4,9 @@ version = "0.1.0"
 description = "Physical UI sound synthesizer for macOS with Hunt-Crossley, Mindlin-Reissner FDTD, rodio/cpal, and DIN 45692 metering"
 authors = ["Forma Acoustic Lab"]
 edition = "2021"
+authors = ["plaunygo"]
+license = "Apache-2.0"
+repository = "https://github.com/plaunygo/FormaAcousticLab"
 
 [lib]
 name = "forma_acoustic_lab_lib"
